@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teddy Gift For You</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    
+    <!-- PAGE 1: NAAM LIKHO -->
+    <div id="page1" class="page active">
+        <div class="glass">
+            <img src="heart image1.jpeg" class="teddy" alt="Teddy">
+            <h1>Aap Ka Naam?</h1>
+            <p>Teddy aap ke liye special gift laya hai 🧸</p>
+            <input type="text" id="nameInput" placeholder="Yahan naam likhen...">
+            <br>
+            <button onclick="goToPage2()">Gift Kholein 🎁</button>
+        </div>
+    </div>
+
+    <!-- PAGE 2: GIFT BOX -->
+    <div id="page2" class="page">
+        <div class="glass">
+            <h1 id="welcomeText">Hello!</h1>
+            <div class="gift-box" onclick="openGift()">🎁</div>
+            <p>Gift pe tap karo! / Tap the gift!</p>
+            <button class="btn-pink" onclick="goToPage3()">Teddy Se Milo 🧸</button>
+        </div>
+    </div>
+
+    <!-- PAGE 3: TEDDY FINAL -->
+    <div id="page3" class="page">
+        <div class="glass">
+            <img src="image1.jpeg" class="teddy teddy-dance" alt="Teddy">
+            <h1 id="finalName">Dear Friend</h1>
+            <div class="message">
+                <p>🧸 Teddy ke dil se:</p>
+                <h2 id="giftMessage">Long Life & Happiness!</h2>
+                <p>Allah aap ko hamesha khush rakhe, sehat de, aur kamyabi de. Ameen ❤️</p>
+                <p class="eng-text">May Allah bless you with long life and happiness</p>
+            </div>
+            <button class="btn-blue" onclick="speakMessage()">🔊 Teddy Ki Awaz Suno</button>
+            <button onclick="goToPage1()">🔄 Naya Gift Banao</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="audio song1.mpeg" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>>>
